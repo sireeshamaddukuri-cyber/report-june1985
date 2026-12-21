@@ -1,0 +1,11 @@
+name: John
+age:30
+city: New York
+is_student: true
+grade:
+-subject: Math
+ grade:A
+-subject: Science
+ grade: A+
+-subject: Physics
+ grade:A

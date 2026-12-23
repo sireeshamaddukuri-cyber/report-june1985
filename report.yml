@@ -4,10 +4,10 @@ city: New York
 is_student: true
 grade:
 -subject: Math
- grade:Y
+ grade:Z
 -subject: Science
- grade: Y+
+ grade: Z+
 -subject: Physics
- grade:Y
+ grade:Z
 subject: Computer
-grade: Y+
+grade: Z+

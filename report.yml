@@ -11,3 +11,10 @@ grade:
  grade:R
 subject: Computer
 grade: R+
+ grade:G
+-subject: Science
+ grade: G+
+-subject: Physics
+ grade:G
+subject: Computer
+grade: G+
